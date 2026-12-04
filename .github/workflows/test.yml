@@ -13,4 +13,4 @@ jobs:
           with:
               python-version: ${{ matrix.python-version }}
         - name: All test
-          run: bash -xv ./test.bash2
+          run: bash -xv ./test2.bash
