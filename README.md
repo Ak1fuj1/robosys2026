@@ -1,28 +1,19 @@
 # csetコマンド
 ![test](https://github.com/Ak1fuj1/robosys2026/actions/workflows/test.yml/badge.svg)
 
-makefileを含むc言語のセットアップを作る
+グラハム数を表示するコマンド
 
 ## インストール方法
-
-`$ git clone https://github.com/Ak1fuj1/robosys2026`
+```
+$ git clone https://github.com/Ak1fuj1/robosys2026
+$ cd robosys2026
+$ chmod +x graham
+```
 
 ## 使い方
 - 実行方法
   
-  `$ ./cset (ファイル名)`
-  
-  - 引数を与えてヘッダファイルを追加することも出来る
-  
-  `$ ./cset (ファイル名) -lm -lpthread`
-  
-
-- ヘッダの追加
-  - [cset_option.txt](cset_option.txt)から引数と対応するヘッダファイルを記入することで追加することができます。
-
-### 対応済みヘッダ
-- math.h
-- pthread.h
+  `$ ./cset (ファイル名)`  
 
 ### 必要なソフトウェア
 - Python

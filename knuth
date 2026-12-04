@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Akito Sudo
+# SPDX-License-Identifier: BSD-3-Clause
+
+
+# xは底および、出力
+# nは指数
+# repeatはクヌースの矢印の数
+# x repeat:1 n:1 x = x
+# x repeat:1 n:2 x = x^n
+# x repeat:2 n:2 x = x^x
+# x repeat:2 n:3 x = x^(x^x)
+import sys
+
+
+def knuth(a, b, n):
+    if n == 1:
+        return a**b
+    elif b == 0:
+        return 1
+    elif b == 1:
+        return a
+    
+    return knuth(a, knuth(a, b - 1, n), n - 1)
+
+
+try:
+    x = int(sys.stdin.readline())
+    n = int(sys.argv[1][1:])
+    
+    if n < 1:
+        raise ValueError("n must be greater than or equal to 1")
+    
+    for b in sys.stdin.readlines():
+        b = int(b)
+        x = knuth(x, b, n)
+
+except ValueError:
+    sys.exit(1)
+
+print(x)
