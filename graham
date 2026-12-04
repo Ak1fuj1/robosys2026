@@ -1,0 +1,25 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Akito Sudo
+# SPDX-License-Identifier: BSD-3-Clause
+
+import sys
+
+def cross(x):
+    x = int(x)
+    return x*x
+
+
+try:
+    x = int(sys.stdin.readline())
+    
+    for line in sys.stdin.readlines():
+        
+        n = int(line)
+        while n > 0:
+            x = cross(x)
+            n = n - 1
+
+except ValueError:
+    sys.exit(1)
+
+print(x)
