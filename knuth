@@ -2,14 +2,6 @@
 # SPDX-FileCopyrightText: 2026 Akito Sudo
 # SPDX-License-Identifier: BSD-3-Clause
 
-
-# xは底および、出力
-# nは指数
-# repeatはクヌースの矢印の数
-# x repeat:1 n:1 x = x
-# x repeat:1 n:2 x = x^n
-# x repeat:2 n:2 x = x^x
-# x repeat:2 n:3 x = x^(x^x)
 import sys
 
 
