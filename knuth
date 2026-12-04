@@ -4,7 +4,6 @@
 
 import sys
 
-
 def knuth(a, b, n):
     if n == 1:
         return a**b
@@ -18,7 +17,10 @@ def knuth(a, b, n):
 
 try:
     x = int(sys.stdin.readline())
-    n = int(sys.argv[1][1:])
+    if len(sys.argv) == 1:
+        n = 1
+    else:
+        n = int(sys.argv[1][1:])
     
     if n < 1:
         raise ValueError("n must be greater than or equal to 1")
